@@ -1579,7 +1579,7 @@ extension URL {
         }
         return URL(filePath: NSHomeDirectory(), directoryHint: .isDirectory)
         #else
-        FileManager.default.homeDirectoryForCurrentUser
+        URL(filePath: String.homeDirectoryPath(), directoryHint: .isDirectory)
         #endif
     }
 
@@ -1600,7 +1600,7 @@ extension URL {
         }
         return URL(filePath: path, directoryHint: .isDirectory)
         #else
-        return FileManager.default.homeDirectory(forUser: user)
+        return String.homeDirectoryPath(forUser: user).map { URL(filePath: $0, directoryHint: .isDirectory) }
         #endif
     }
 
