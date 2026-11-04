@@ -18,7 +18,7 @@
 @available(macOS 10.10, iOS 8.0, watchOS 2.0, tvOS 9.0, *)
 public struct Locale : Hashable, Equatable, Sendable {
 
-#if FOUNDATION_FRAMEWORK
+#if (FOUNDATION_FRAMEWORK || FOUNDATION_OBJC_TYPES)
     public typealias LanguageDirection = NSLocale.LanguageDirection
 #else
     public enum LanguageDirection : UInt, Sendable {

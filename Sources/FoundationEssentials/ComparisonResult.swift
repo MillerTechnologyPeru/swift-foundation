@@ -10,7 +10,7 @@
 //
 //===----------------------------------------------------------------------===//
 
-#if !FOUNDATION_FRAMEWORK
+#if !(FOUNDATION_FRAMEWORK || FOUNDATION_OBJC_TYPES)
 
 /// Used to indicate how items in a request are ordered, from the first one given in a method invocation or function call to the last (that is, left to right in code).
 /// Given the function:

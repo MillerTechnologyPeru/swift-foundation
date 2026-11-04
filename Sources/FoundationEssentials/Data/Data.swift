@@ -2090,7 +2090,7 @@ public struct Data : Equatable, Hashable, RandomAccessCollection, MutableCollect
         _representation = representation
     }
 
-#if FOUNDATION_FRAMEWORK
+#if (FOUNDATION_FRAMEWORK || FOUNDATION_OBJC_TYPES)
     public typealias ReadingOptions = NSData.ReadingOptions
     public typealias WritingOptions = NSData.WritingOptions
 #else
@@ -2879,7 +2879,7 @@ public struct Data : Equatable, Hashable, RandomAccessCollection, MutableCollect
 @available(*, unavailable)
 extension Data.Deallocator : Sendable {}
 
-#if !FOUNDATION_FRAMEWORK
+#if !(FOUNDATION_FRAMEWORK || FOUNDATION_OBJC_TYPES)
 // MARK: Exported Types
 extension Data {
     public struct SearchOptions : OptionSet, Sendable {

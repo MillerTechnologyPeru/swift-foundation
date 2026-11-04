@@ -50,7 +50,7 @@ extension String {
         public static let utf32LittleEndian = Encoding(rawValue: 0x9c000100)
     }
 
-#if FOUNDATION_FRAMEWORK
+#if (FOUNDATION_FRAMEWORK || FOUNDATION_OBJC_TYPES)
     public typealias EncodingConversionOptions = NSString.EncodingConversionOptions
     public typealias EnumerationOptions = NSString.EnumerationOptions
 #endif // FOUNDATION_FRAMEWORK

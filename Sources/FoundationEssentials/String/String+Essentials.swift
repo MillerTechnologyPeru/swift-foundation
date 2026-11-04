@@ -13,7 +13,7 @@
 // MARK: - Exported Types
 @available(macOS 10.10, iOS 8.0, watchOS 2.0, tvOS 9.0, *)
 extension String {
-#if FOUNDATION_FRAMEWORK
+#if (FOUNDATION_FRAMEWORK || FOUNDATION_OBJC_TYPES)
     public typealias CompareOptions = NSString.CompareOptions
 #else
     /// These options apply to the various search/find and comparison methods (except where noted).

@@ -264,7 +264,7 @@ public struct TimeZone : Hashable, Equatable, Sendable {
 /// Constants you use to specify a style when presenting time zone names.
 @available(macOS 10.10, iOS 8.0, watchOS 2.0, tvOS 9.0, *)
 extension TimeZone {
-#if !FOUNDATION_FRAMEWORK
+#if !(FOUNDATION_FRAMEWORK || FOUNDATION_OBJC_TYPES)
 /// Enum you use to specify different name style of a time zone.
     public enum NameStyle : Int, Sendable {
         /// Specifies a standard name style. For example, “Central Standard Time” for Central Time.

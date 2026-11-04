@@ -667,7 +667,7 @@ public struct URL: Equatable, Sendable, Hashable {
     private var _padding: URLParseInfo?
 #endif
 
-#if FOUNDATION_FRAMEWORK && !NO_FILESYSTEM
+#if (FOUNDATION_FRAMEWORK || FOUNDATION_OBJC_TYPES) && !NO_FILESYSTEM
     public typealias BookmarkResolutionOptions = NSURL.BookmarkResolutionOptions
     public typealias BookmarkCreationOptions = NSURL.BookmarkCreationOptions
 #endif
