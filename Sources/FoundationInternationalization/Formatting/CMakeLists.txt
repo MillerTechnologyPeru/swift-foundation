@@ -15,7 +15,7 @@
 target_include_directories(FoundationInternationalization PRIVATE .)
 target_sources(FoundationInternationalization PRIVATE
     Date/Date+AnchoredRelativeFormatStyle.swift
-    Date/Date+ComponentsFormatStyle+Stub.swift
+    Date/Date+ComponentsFormatStyle.swift
     Date/Date+IntervalFormatStyle.swift
     Date/Date+RelativeFormatStyle.swift
     Date/Date+VerbatimFormatStyle.swift
